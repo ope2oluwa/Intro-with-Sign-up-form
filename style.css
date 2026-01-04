@@ -1,0 +1,13 @@
+body {
+  background: url("images/bg-intro-mobile.png");
+  background-size: cover;
+  background-position: center;
+  background-color: rgb(255, 121, 120);
+}
+
+@media (min-width: 1024px) {
+  body {
+    background: url("images/bg-intro-desktop.png");
+    background-color: rgb(255, 121, 120);
+  }
+}
